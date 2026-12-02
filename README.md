@@ -46,7 +46,7 @@ Important mechanisms should remain understandable, falsifiable, benchmarkable, r
 - [MATURITY.md](MATURITY.md) — legacy bootstrap maturity labels.
 - [ARCHITECTURE.md](ARCHITECTURE.md) — cross-repository system map.
 - [OPEN_QUESTIONS.md](OPEN_QUESTIONS.md) — what remains unanswered.
-- [OPSLE_SITE_PLAN.md](OPSLE_SITE_PLAN.md) — future opsle.com content architecture.
+- [OPSLE_SITE_PLAN.md](OPSLE_SITE_PLAN.md) — future site content architecture.
 
 Validate ledger integrity with `python3 tools/validate_program.py`. Regenerate the
 dashboard and priority view with `python3 tools/render_program_status.py`.
